@@ -1,0 +1,17 @@
+{
+  "script": "193_table1_original314_matched_v1_4.py",
+  "modes": {
+    "selftest": "No project data required; verified PASS.",
+    "preflight": "Requires 192 v1.1, 161e, Q fold map, five 164j fold HGB models, 39,962 event table, 168d auxiliary exports, network table, and frozen 166g optical table.",
+    "matched-refit": "Requires event-level q_obs/gauge_id and optical/calendar/static inputs; event-level Q records are not included in the public candidate."
+  },
+  "not_included": [
+    "39,962-row Q event table",
+    "168d q_head_export directory",
+    "166g 73,200-row Q-blind optical predictions",
+    "Q fold map",
+    "five 164j HGB joblib models",
+    "static FDC model bundles"
+  ],
+  "reason": "Data rights and full source provenance review pending; no raw discharge time series or gauge identifiers should be redistributed without permission."
+}

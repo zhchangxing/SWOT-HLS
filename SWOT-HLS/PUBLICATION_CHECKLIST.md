@@ -1,0 +1,5 @@
+# Before publishing
+
+This is a repository-preparation candidate, not an existing public repository. The authors must approve the code license and the distribution of the supplied indexes. Confirm the exact data citations in the manuscript, particularly access to the historical DRQ-related discharge archive. Do not describe the logical observation index as an exact granule download manifest, or the code as a turnkey end-to-end reproduction. For generated research materials not deposited, state why and what can actually be supplied upon request, consistent with provider terms. The authors should be prepared to respond to editorial requests for a minimal supporting dataset. See https://www.mdpi.com/journal/remotesensing/instructions .
+
+Create an empty repository, review the files and license, upload only this package's extracted contents, and record its actual public URL or release DOI in the manuscript. Do not upload the internal historical experiment directory, credentials, datasets or trained models. The package integrity test does not certify third-party access or scientific reproduction.

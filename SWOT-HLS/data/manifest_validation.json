@@ -1,0 +1,36 @@
+{
+  "status": "PASS_INTERNAL_INDEX_CONSISTENCY_NOT_PROVIDER_RESOLUTION",
+  "wse_rows": 53772,
+  "wse_reaches": 2133,
+  "wse_basins": 429,
+  "q_T40_rows": 73200,
+  "q_T40_reaches": 1830,
+  "q_candidate_reaches": 2467,
+  "q_candidate_basins": 441,
+  "overlap_reaches": 46,
+  "union_reaches": 4554,
+  "union_basins": 738,
+  "cross_fold_basins": 0,
+  "overlap_fold_conflicts": 0,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "max_wse_pair_gap_hours": 71.99388888888889,
+  "wse_HLS_date_range": [
+    "2023-07-24T13:38:39+00:00",
+    "2026-08-08T16:27:11+00:00"
+  ],
+  "q_HLS_date_range": [
+    "2013-05-01",
+    "2023-05-19"
+  ],
+  "evaluation_fold_membership": "PASS",
+  "provider_granule_resolution": "NOT VERIFIED: logical keys do not include tile/granule identifiers",
+  "gauge_source_mapping": "NOT INCLUDED",
+  "T80_scene_index": "NOT INCLUDED",
+  "sha256": {
+    "wse_observation_manifest.csv.gz": "60b86362ce33409c5e629c77020460ea1bf6d5507045d233f7b5cd734b0bd8c9",
+    "q_optical_manifest.csv.gz": "c7aae69d5d41c32bdb6ace69f6055ed09007131da2eaa9677163319faf4ee69f",
+    "q_candidate_reach_fold_manifest.csv": "db788bae4163ab328f4e71765ce45eeb882179391e51bbb21e2b1544025624fc",
+    "reach_fold_manifest.csv": "8f798b72dc39233ef1c8a1231592af1a78ac2fed09fbe77c4f5befbccf5125c5"
+  }
+}

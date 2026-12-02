@@ -1,0 +1,10 @@
+191 full replay in this build environment:
+Python 3.13.5
+scikit-learn 1.8.0
+LightGBM 4.6.0
+NumPy 2.3.5
+pandas 2.2.3
+SciPy 1.17.0
+
+192 selftest and 193 selftest passed in the same environment.
+This is the current container verification environment, not a claim about the authors' final training workstation. The manuscript Software and Computational Environment section should use the confirmed author-side environment.

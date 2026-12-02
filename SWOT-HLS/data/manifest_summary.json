@@ -1,0 +1,31 @@
+{
+  "status": "METADATA_EXPORTED_REVIEW_REQUIRED",
+  "wse_rows": 53772,
+  "q_scene_rows": 73200,
+  "q_candidate_reaches": 2467,
+  "wse_columns": [
+    "reach_id",
+    "swot_event_key",
+    "scene_group_id",
+    "final_hydro_fold",
+    "product",
+    "acquisition_datetime_utc",
+    "swot_event_time_utc",
+    "sequence_index_time_0based",
+    "final_hydro_group"
+  ],
+  "q_columns": [
+    "reach_id",
+    "observation_date",
+    "logical_scene_key",
+    "final_hydro_fold",
+    "product",
+    "scene_order0"
+  ],
+  "q_candidate_columns": [
+    "reach_id",
+    "final_hydro_fold",
+    "final_hydro_group"
+  ],
+  "note": "Only allowlisted identifiers. Provider granule resolution and rights not established by this script. No observed Q, WSE values, image pixels, weights, or local path columns."
+}
