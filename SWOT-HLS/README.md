@@ -35,7 +35,7 @@ python run_suitability.py --root /path/to/local_project --mode preflight
 python run_suitability.py --root /path/to/local_project --mode full
 ```
 
-The default full mode refits the original RF classifiers, then runs the fixed LightGBM screening and train-fold gate selection. The optional `--frozen-rf` mode uses locally archived original 186 inner and outer probabilities and the replay audit (not distributed). That mode was reproduced against the authors' frozen inputs. The full RF-refit path has not completed end-to-end parity testing. The historical 190 comparator is no longer required. Screening is retrospective grouped cross-validation, not an independent external test. The evaluation manifest includes 1,779 WSE reaches and 1,686 Q reaches; one invalid Q metric row is excluded in the classifier evaluation.
+The default full mode refits the original RF classifiers, then runs the fixed LightGBM screening and train-fold gate selection. The optional `--frozen-rf` mode uses locally archived original 186 inner and outer probabilities and the replay audit (not distributed). That mode was reproduced against the authors' frozen inputs. The full RF-refit path has not completed end-to-end parity testing. The historical 190 comparator is no longer required. The evaluation manifest includes 1,779 WSE reaches and 1,686 Q reaches; one invalid Q metric row is excluded in the classifier evaluation.
 
 ## Verification and data access
 
